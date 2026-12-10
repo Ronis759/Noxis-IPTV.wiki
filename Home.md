@@ -20,6 +20,6 @@ Noxis IPTV — приложение для просмотра IPTV на Android 
 
 - Репозиторий: https://github.com/Ronis759/Noxis-IPTV
 - Релизы (APK): https://github.com/Ronis759/Noxis-IPTV/releases
-- Форум: https://4pda.to/forum/index.php?showtopic=1092881
+- Форум: https://4pda.to/forum/index.php?showtopic=1129204
 
 Если что-то не работает — напишите, что именно и на какой приставке.
